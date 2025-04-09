@@ -15,6 +15,17 @@
 		303D1A0C2DA468B400FAFA7F /* BookSearchingAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303D1A0B2DA468B400FAFA7F /* BookSearchingAppTests.swift */; };
 		303D1A162DA468B400FAFA7F /* BookSearchingAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303D1A152DA468B400FAFA7F /* BookSearchingAppUITests.swift */; };
 		303D1A182DA468B400FAFA7F /* BookSearchingAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303D1A172DA468B400FAFA7F /* BookSearchingAppUITestsLaunchTests.swift */; };
+		3049F3A72DA46AD100418C06 /* Book.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3049F3A62DA46AD100418C06 /* Book.swift */; };
+		3049F3A92DA46B1300418C06 /* APIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3049F3A82DA46B1300418C06 /* APIService.swift */; };
+		3049F3AB2DA46B4E00418C06 /* SearchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3049F3AA2DA46B4E00418C06 /* SearchViewModel.swift */; };
+		3049F3AD2DA46B7700418C06 /* FavoritesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3049F3AC2DA46B7700418C06 /* FavoritesViewModel.swift */; };
+		3049F3B02DA46BAD00418C06 /* BookModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 3049F3AE2DA46BAD00418C06 /* BookModel.xcdatamodeld */; };
+		3049F3B22DA46C7000418C06 /* CoreDataService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3049F3B12DA46C7000418C06 /* CoreDataService.swift */; };
+		3049F3B42DA46CE100418C06 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3049F3B32DA46CE100418C06 /* SearchView.swift */; };
+		3049F3B62DA46D0D00418C06 /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3049F3B52DA46D0D00418C06 /* FavoritesView.swift */; };
+		30D062AE2DA4D393003137E6 /* OpenLibraryModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D062AD2DA4D393003137E6 /* OpenLibraryModels.swift */; };
+		30FB84242DA4BC6500E05BBF /* BookEntity+CoreDataClass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30FB84222DA4BC6500E05BBF /* BookEntity+CoreDataClass.swift */; };
+		30FB84252DA4BC6500E05BBF /* BookEntity+CoreDataProperties.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30FB84232DA4BC6500E05BBF /* BookEntity+CoreDataProperties.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -46,6 +57,17 @@
 		303D1A112DA468B400FAFA7F /* BookSearchingAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BookSearchingAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		303D1A152DA468B400FAFA7F /* BookSearchingAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookSearchingAppUITests.swift; sourceTree = "<group>"; };
 		303D1A172DA468B400FAFA7F /* BookSearchingAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookSearchingAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		3049F3A62DA46AD100418C06 /* Book.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Book.swift; sourceTree = "<group>"; };
+		3049F3A82DA46B1300418C06 /* APIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIService.swift; sourceTree = "<group>"; };
+		3049F3AA2DA46B4E00418C06 /* SearchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchViewModel.swift; sourceTree = "<group>"; };
+		3049F3AC2DA46B7700418C06 /* FavoritesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesViewModel.swift; sourceTree = "<group>"; };
+		3049F3AF2DA46BAD00418C06 /* CoreDataEntity.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = CoreDataEntity.xcdatamodel; sourceTree = "<group>"; };
+		3049F3B12DA46C7000418C06 /* CoreDataService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreDataService.swift; sourceTree = "<group>"; };
+		3049F3B32DA46CE100418C06 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		3049F3B52DA46D0D00418C06 /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavoritesView.swift; sourceTree = "<group>"; };
+		30D062AD2DA4D393003137E6 /* OpenLibraryModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenLibraryModels.swift; sourceTree = "<group>"; };
+		30FB84222DA4BC6500E05BBF /* BookEntity+CoreDataClass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BookEntity+CoreDataClass.swift"; sourceTree = "<group>"; };
+		30FB84232DA4BC6500E05BBF /* BookEntity+CoreDataProperties.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BookEntity+CoreDataProperties.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,6 +98,8 @@
 		303D19EC2DA468B200FAFA7F = {
 			isa = PBXGroup;
 			children = (
+				30FB84222DA4BC6500E05BBF /* BookEntity+CoreDataClass.swift */,
+				30FB84232DA4BC6500E05BBF /* BookEntity+CoreDataProperties.swift */,
 				303D19F72DA468B200FAFA7F /* BookSearchingApp */,
 				303D1A0A2DA468B400FAFA7F /* BookSearchingAppTests */,
 				303D1A142DA468B400FAFA7F /* BookSearchingAppUITests */,
@@ -101,6 +125,15 @@
 				303D19FC2DA468B200FAFA7F /* Item.swift */,
 				303D19FE2DA468B400FAFA7F /* Assets.xcassets */,
 				303D1A002DA468B400FAFA7F /* Preview Content */,
+				3049F3A62DA46AD100418C06 /* Book.swift */,
+				3049F3A82DA46B1300418C06 /* APIService.swift */,
+				3049F3AA2DA46B4E00418C06 /* SearchViewModel.swift */,
+				3049F3AC2DA46B7700418C06 /* FavoritesViewModel.swift */,
+				30D062AD2DA4D393003137E6 /* OpenLibraryModels.swift */,
+				3049F3AE2DA46BAD00418C06 /* BookModel.xcdatamodeld */,
+				3049F3B12DA46C7000418C06 /* CoreDataService.swift */,
+				3049F3B32DA46CE100418C06 /* SearchView.swift */,
+				3049F3B52DA46D0D00418C06 /* FavoritesView.swift */,
 			);
 			path = BookSearchingApp;
 			sourceTree = "<group>";
@@ -260,9 +293,20 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3049F3B62DA46D0D00418C06 /* FavoritesView.swift in Sources */,
+				3049F3B42DA46CE100418C06 /* SearchView.swift in Sources */,
+				3049F3AB2DA46B4E00418C06 /* SearchViewModel.swift in Sources */,
+				3049F3AD2DA46B7700418C06 /* FavoritesViewModel.swift in Sources */,
 				303D19FB2DA468B200FAFA7F /* ContentView.swift in Sources */,
+				3049F3B02DA46BAD00418C06 /* BookModel.xcdatamodeld in Sources */,
+				3049F3A92DA46B1300418C06 /* APIService.swift in Sources */,
+				30FB84252DA4BC6500E05BBF /* BookEntity+CoreDataProperties.swift in Sources */,
 				303D19FD2DA468B200FAFA7F /* Item.swift in Sources */,
+				3049F3A72DA46AD100418C06 /* Book.swift in Sources */,
+				30FB84242DA4BC6500E05BBF /* BookEntity+CoreDataClass.swift in Sources */,
+				3049F3B22DA46C7000418C06 /* CoreDataService.swift in Sources */,
 				303D19F92DA468B200FAFA7F /* BookSearchingAppApp.swift in Sources */,
+				30D062AE2DA4D393003137E6 /* OpenLibraryModels.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -586,6 +630,19 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		3049F3AE2DA46BAD00418C06 /* BookModel.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				3049F3AF2DA46BAD00418C06 /* CoreDataEntity.xcdatamodel */,
+			);
+			currentVersion = 3049F3AF2DA46BAD00418C06 /* CoreDataEntity.xcdatamodel */;
+			path = BookModel.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 303D19ED2DA468B200FAFA7F /* Project object */;
 }
